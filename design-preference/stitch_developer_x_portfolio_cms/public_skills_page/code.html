@@ -1,0 +1,333 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills — Alex Rivera, Software Engineer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#ADC6FF',
+        'on-primary': '#002E6A',
+        'primary-container': '#4D8EFF',
+        'on-primary-container': '#001C46',
+        'secondary': '#B1C6F9',
+        'on-secondary': '#182F59',
+        'secondary-container': '#304671',
+        'on-secondary-container': '#9FB5E7',
+        'tertiary': '#FFB786',
+        'on-tertiary': '#502400',
+        'tertiary-container': '#DF7412',
+        'on-tertiary-container': '#351600',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'success': '#34D399',
+        'on-success': '#00291B',
+        'warning': '#FBBF24',
+        'on-warning': '#332200',
+        'background': '#10131A',
+        'on-background': '#E1E2EC',
+        'surface': '#10131A',
+        'surface-dim': '#10131A',
+        'surface-bright': '#363941',
+        'surface-container-lowest': '#0B0E15',
+        'surface-container-low': '#191B23',
+        'surface-container': '#1D2027',
+        'surface-container-high': '#272A31',
+        'surface-container-highest': '#32353C',
+        'on-surface': '#E1E2EC',
+        'surface-variant': '#424754',
+        'on-surface-variant': '#C2C6D6',
+        'outline': '#8C909F',
+        'outline-variant': '#424754',
+        'inverse-surface': '#E1E2EC',
+        'inverse-on-surface': '#2E3038',
+        'inverse-primary': '#005AC2',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Jost"', 'sans-serif'],
+        'headline': ['"Jost"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Public Navbar -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-6">
+        <a href="/" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+          <span class="w-9 h-9 rounded bg-primary-container text-on-primary-container flex items-center justify-center font-mono text-title-md" data-design-text-token="title-md">AR</span>
+          <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Alex Rivera</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="/" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="/about" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">About</a>
+          <a href="/skills" class="font-label text-label-lg text-primary" data-design-text-token="label-lg">Skills</a>
+          <a href="/projects" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Projects</a>
+          <a href="/contact" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="#resume" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-lg hover:border-outline hover:bg-surface-container-highest transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">Resume</span>
+          </a>
+
+          <button type="button" aria-label="Toggle navigation menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container border border-outline-variant text-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-6 py-section flex flex-col gap-16">
+
+      <!-- Page Header -->
+      <header class="flex flex-col gap-4 max-w-3xl">
+        <span class="font-mono text-label-sm text-primary" data-design-text-token="label-sm">/skills</span>
+        <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+          Technical Capabilities &amp; Stack
+        </h1>
+        <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+          Technologies I use in production across backend systems, frontend architecture, data storage, and cloud infrastructure—organized by domain rather than arbitrary percentage bars.
+        </p>
+      </header>
+
+      <!-- Category 1: Programming Languages -->
+      <section data-cms-section="skills-languages" class="flex flex-col gap-6">
+        <div class="flex items-center justify-between border-b border-outline-variant pb-3">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">terminal</span>
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Programming Languages</h2>
+          </div>
+          <span class="font-mono text-label-sm text-on-surface-variant" data-design-text-token="label-sm">4 skills</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">TypeScript</span>
+              <span class="px-2 py-0.5 rounded bg-surface-container font-mono text-label-sm text-primary" data-design-text-token="label-sm">Primary</span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">End-to-end type safety across React frontends, Node APIs, and shared SDKs.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Go (Golang)</span>
+              <span class="px-2 py-0.5 rounded bg-surface-container font-mono text-label-sm text-primary" data-design-text-token="label-sm">Primary</span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Concurrent microservices, gRPC servers, and high-throughput ingestion workers.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Rust</span>
+              <span class="px-2 py-0.5 rounded bg-surface-container font-mono text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Production</span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">WebAssembly modules, CLI tooling, and memory-critical parsers.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Python</span>
+              <span class="px-2 py-0.5 rounded bg-surface-container font-mono text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Production</span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Data pipelines, evaluation scripts, and FastAPI ML inference wrappers.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Category 2: Frontend & Frameworks -->
+      <section data-cms-section="skills-frontend" class="flex flex-col gap-6">
+        <div class="flex items-center justify-between border-b border-outline-variant pb-3">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">web</span>
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Frontend Development &amp; Frameworks</h2>
+          </div>
+          <span class="font-mono text-label-sm text-on-surface-variant" data-design-text-token="label-sm">4 skills</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <article class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">React.js &amp; Vite</span>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Modular component architectures, custom hooks, and fast HMR builds.</p>
+          </article>
+          <article class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Next.js</span>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Server-rendered applications, incremental static regeneration, and edge middleware.</p>
+          </article>
+          <article class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Tailwind CSS</span>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Token-driven design systems, responsive grids, and accessible dark themes.</p>
+          </article>
+          <article class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">WebSockets &amp; Canvas</span>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Real-time telemetry streaming and 60fps interactive flamegraphs.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Category 3: Backend & Databases -->
+      <section data-cms-section="skills-backend" class="flex flex-col gap-6">
+        <div class="flex items-center justify-between border-b border-outline-variant pb-3">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">dns</span>
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Backend &amp; Databases</h2>
+          </div>
+          <span class="font-mono text-label-sm text-on-surface-variant" data-design-text-token="label-sm">4 skills</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <article class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Node.js &amp; Express</span>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">RESTful CMS APIs, JWT auth middleware, and structured validation.</p>
+          </article>
+          <article class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">MongoDB &amp; Mongoose</span>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Dynamic schema modeling for CMS page sections, projects, and analytics.</p>
+          </article>
+          <article class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">PostgreSQL &amp; ClickHouse</span>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Transactional relational workloads and columnar time-series rollups.</p>
+          </article>
+          <article class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Redis &amp; gRPC</span>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Distributed caching, pub/sub event buses, and strongly-typed RPC.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Category 4: Developer Tools & Infrastructure -->
+      <section data-cms-section="skills-tools" class="flex flex-col gap-6">
+        <div class="flex items-center justify-between border-b border-outline-variant pb-3">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">build</span>
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Developer Tools &amp; Other Technical Skills</h2>
+          </div>
+          <span class="font-mono text-label-sm text-on-surface-variant" data-design-text-token="label-sm">4 skills</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <article class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Docker &amp; Kubernetes</span>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Multi-stage container builds, Helm charts, and zero-downtime rollouts.</p>
+          </article>
+          <article class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">OpenTelemetry</span>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Distributed trace instrumentation, Prometheus metrics, and Grafana dashboards.</p>
+          </article>
+          <article class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">GitHub Actions CI/CD</span>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Automated test matrices, linting gates, and release pipelines.</p>
+          </article>
+          <article class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">System Architecture</span>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">RFC authoring, load testing, capacity planning, and incident postmortems.</p>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer data-cms-section="footer" class="border-t border-outline-variant bg-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-6 py-10 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-3">
+          <span class="w-7 h-7 rounded bg-surface-container-high border border-outline-variant text-on-surface flex items-center justify-center font-mono text-label-sm" data-design-text-token="label-sm">AR</span>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">© 2026 Alex Rivera. Managed via DevStudio CMS.</p>
+        </div>
+
+        <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-6">
+          <a href="/" class="font-label text-label-md text-on-surface-variant hover:text-on-surface" data-design-text-token="label-md">Home</a>
+          <a href="/about" class="font-label text-label-md text-on-surface-variant hover:text-on-surface" data-design-text-token="label-md">About</a>
+          <a href="/skills" class="font-label text-label-md text-primary" data-design-text-token="label-md">Skills</a>
+          <a href="/projects" class="font-label text-label-md text-on-surface-variant hover:text-on-surface" data-design-text-token="label-md">Projects</a>
+          <a href="/contact" class="font-label text-label-md text-on-surface-variant hover:text-on-surface" data-design-text-token="label-md">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-4">
+          <a href="https://github.com" class="font-mono text-label-sm text-on-surface-variant hover:text-primary" data-design-text-token="label-sm">GitHub</a>
+          <a href="https://linkedin.com" class="font-mono text-label-sm text-on-surface-variant hover:text-primary" data-design-text-token="label-sm">LinkedIn</a>
+          <a href="/admin/login" class="font-mono text-label-sm text-outline hover:text-primary" data-design-text-token="label-sm">Admin CMS</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
