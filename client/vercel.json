@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/api/:path*",
+      "destination": "https://portfolio-lalit-pt80.onrender.com/api/:path*"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "https://portfolio-lalit-pt80.onrender.com/sitemap.xml"
+    },
+    {
       "source": "/((?!api/|sitemap\\.xml|robots\\.txt|assets/).*)",
       "destination": "/index.html"
     }
